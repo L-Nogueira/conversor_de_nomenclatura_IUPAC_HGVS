@@ -1,0 +1,3 @@
+O seguinte repositório hospeda os scripts para realização da conversão da nomenclatura de mutações geneticas do padrão IUPAC, fornecido pela ferramenta ANNOVAR, para o padrão HGVS, utilizado pela maioria das ferramentas online para a análise de oncogenicidade de mutações.
+
+O script com as funções usa pandas e regex para manipular os dados, com a finalidade de modificar o padrão de escrita da mutação mas sem alterar nenhum dado significante que possa levar a uma possível má interpretação do resultado.
